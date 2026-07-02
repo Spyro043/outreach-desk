@@ -4,6 +4,9 @@
 
 ## 启动方式
 
+### .exe
+直接运行release压缩包内的Outreach Desk ,VP.exe
+
 ### 桌面程序方式
 
 安装依赖后运行：
@@ -48,24 +51,6 @@ PORT=5173
 ```
 
 界面保存的设置优先用于程序运行。
-
-## 打包 EXE
-
-安装依赖后运行：
-
-```powershell
-npm run build:win
-```
-
-生成文件会在 `dist/` 目录里，例如 `Outreach-Desk-0.1.0.exe`。
-
-如果需要安装包版本：
-
-```powershell
-npm run build:win-installer
-```
-
-API Key 只保存在本机配置文件，不写到浏览器页面或前端 JS 里。
 
 ## 当前能力
 
