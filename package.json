@@ -1,0 +1,47 @@
+{
+  "name": "outreach-desk",
+  "version": "0.1.0",
+  "description": "B2B outreach desktop app with email verification and AI email generation",
+  "main": "electron-main.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "desktop": "electron .",
+    "build:win-dir": "electron-builder --win dir",
+    "build:win": "electron-builder --win portable",
+    "build:win-installer": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.outreachdesk.app",
+    "productName": "Outreach Desk",
+    "files": [
+      "app.js",
+      "electron-main.js",
+      "index.html",
+      "server.js",
+      "styles.css",
+      "README.md",
+      "ROADMAP.md",
+      "package.json"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "portable": {
+      "artifactName": "Outreach-Desk-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}
